@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=AsistanPars
+GenericName=Kişisel Yaşam Merkezi
+Comment=Harita, haber, not, hava durumu, takvim, saat araçları ve Gemini
+Exec=@EXEC@
+Icon=@ICON@
+Terminal=false
+Categories=Utility;Office;Network;
+StartupNotify=true
+StartupWMClass=AsistanPars
+Keywords=asistan;not;takvim;hava;döviz;alarm;gemini;
+
