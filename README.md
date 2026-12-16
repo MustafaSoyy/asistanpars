@@ -29,7 +29,7 @@ AsistanPars, Pardus 25 için hazırlanan kişisel yaşam ve yapay zekâ merkezid
 
 ## Pardus 25 temiz kurulum
 
-[AsistanPars Releases sayfasını aç](https://github.com/techasl7585/AsistanPars-Pardus-v1.0.0/releases/latest)
+[Orijinal takım projesinin hazır kurulum paketleri](https://github.com/techasl7585/AsistanPars-Pardus-v1.0.0/releases/latest)
 
 Releases sayfasından şu dosyayı indirin:
 
