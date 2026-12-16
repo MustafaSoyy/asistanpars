@@ -11,7 +11,11 @@ export function useLocalStorage(key, initialValue) {
   });
 
   useEffect(() => {
-    localStorage.setItem(key, JSON.stringify(value));
+    try {
+      localStorage.setItem(key, JSON.stringify(value));
+    } catch (error) {
+      console.warn("Yerel kayıt başarısız:", error);
+    }
   }, [key, value]);
 
   return [value, setValue];
@@ -72,7 +76,8 @@ export function useAsync(factory, deps) {
   useEffect(() => {
     let active = true;
     setState((previous) => ({ ...previous, loading: true, error: null }));
-    factory()
+    Promise.resolve()
+      .then(factory)
       .then((data) => {
         if (active) setState({ loading: false, data, error: null });
       })
