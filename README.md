@@ -46,5 +46,12 @@ Kurulumdan sonra AsistanPars uygulamalar menüsünde görünür.
 
 Bu bölümlerin çalışması için internet bağlantısı gerekir.
 
+## İlk çalıştırma kontrolü
 
+| Deneme | Beklenen sonuç |
+| --- | --- |
+| Örnek bir not oluşturup sabitleyin ve uygulamayı yeniden açın. | Not ve sabitleme durumu korunur. |
+| Hava durumu ve haber panellerini ayrı ayrı açın. | Her panel kendi içeriğini yükler. |
+| Haritada iki herkese açık yer arasında rota isteyin. | Rota harita panelinde görüntülenir. |
 
+Bir panel yüklenmiyorsa diğer panelleri de deneyin. Hata bildirimine uygulama sürümünü, etkilenen paneli ve tekrarlama adımlarını ekleyin. Ekran görüntüsünde kişisel notları, hesap bilgilerini ve konumu gizleyin.
