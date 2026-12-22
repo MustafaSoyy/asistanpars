@@ -40,9 +40,15 @@ export async function request(url, { text = false } = {}) {
     return text ? result.text : JSON.parse(result.text);
   }
 
-  const response = await fetch(url);
-  if (!response.ok) throw new Error(`İstek başarısız (${response.status})`);
-  return text ? response.text() : response.json();
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 15000);
+  try {
+    const response = await fetch(url, { signal: controller.signal });
+    if (!response.ok) throw new Error(`İstek başarısız (${response.status})`);
+    return await (text ? response.text() : response.json());
+  } finally {
+    clearTimeout(timeout);
+  }
 }
 
 export function openExternal(url) {
